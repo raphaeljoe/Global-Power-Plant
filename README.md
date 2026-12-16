@@ -82,7 +82,7 @@ Notebook menggunakan Python serta library Pandas, NumPy, Matplotlib, Seaborn, da
 - **Universitas:** Universitas Andalas
 
 
-## 👥. Informasi Kelompok
+## Informasi Kelompok
 
 **Kelompok 9**
 
