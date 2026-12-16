@@ -73,7 +73,7 @@ Notebook juga menjalankan simulasi pembangkit contoh dengan kapasitas 100 MW, su
 
 Notebook menggunakan Python serta library Pandas, NumPy, Matplotlib, Seaborn, dan Scikit-learn. Nama file dataset harus sesuai dengan nama yang dirujuk oleh kode notebook.
 
-## Identitas kelompok
+## Informasi Akademik
 
 - **Mata kuliah:** Pengantar Data Sains
 - **Dosen pengampu:** Dr. Nadhifa Sofia, S.Kom
