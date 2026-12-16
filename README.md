@@ -81,12 +81,17 @@ Notebook menggunakan Python serta library Pandas, NumPy, Matplotlib, Seaborn, da
 - **Fakultas:** Ekonomi dan Bisnis
 - **Universitas:** Universitas Andalas
 
-### Anggota kelompok
 
-1. Irvan Novery — 2310512042
-2. Nada Dwi Rahmi — 2410511007
-3. Nadif Ghaly Afta — 2410512021
-4. Raphael Joenifer — 2410512037
+## 👥. Informasi Kelompok
+
+**Kelompok 9**
+
+| No. | Nama Anggota | NIM |
+|---|---|---|
+| 1 | Raphael Joenifer | 2410512037 |
+| 2 | Nada Dwi Rahmi | 2410511007 |
+| 3 | Irvan Novery | 2310512042 |
+| 4 | Nadif Ghaly Afta | 2410512021 |
 
 ---
 Proyek ini dibuat untuk keperluan pembelajaran dan tugas akhir mata kuliah. Hasil model sebaiknya ditafsirkan sesuai karakteristik, keterbatasan, dan cakupan dataset.
